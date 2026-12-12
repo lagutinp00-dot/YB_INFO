@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Учебный батальон — материалы и презентации</title>
+<style>
+    :root {
+        --bg: #0d1117;
+        --bg-card: #161b22;
+        --accent: #3fb950;
+        --accent-dim: #238636;
+        --text: #e6edf3;
+        --text-dim: #8b949e;
+        --border: #30363d;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+    }
+    header {
+        background: linear-gradient(180deg, #10240f 0%, var(--bg) 100%);
+        border-bottom: 1px solid var(--border);
+        padding: 48px 20px 40px;
+        text-align: center;
+    }
+    header h1 {
+        font-size: 32px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--accent);
+    }
+    header .sub {
+        color: var(--text-dim);
+        margin-top: 8px;
+        font-size: 15px;
+    }
+    header .flagline {
+        width: 120px;
+        height: 3px;
+        margin: 16px auto 0;
+        background: linear-gradient(90deg, #3fb950 50%, #58a6ff 50%);
+        border-radius: 2px;
+    }
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px 64px; }
+    h2 {
+        font-size: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin: 40px 0 16px;
+        color: var(--accent);
+        border-left: 4px solid var(--accent);
+        padding-left: 12px;
+    }
+    h2:first-of-type { margin-top: 8px; }
+    .card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 16px 20px;
+        margin-bottom: 12px;
+        transition: border-color .2s, transform .15s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card .info { flex: 1; min-width: 0; }
+    .card .title { font-size: 17px; font-weight: 600; }
+    .card .desc { font-size: 13px; color: var(--text-dim); margin-top: 2px; }
+    .card a.btn {
+        display: inline-block;
+        background: var(--accent-dim);
+        color: #fff;
+        text-decoration: none;
+        padding: 8px 18px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: background .2s;
+    }
+    .card a.btn:hover { background: var(--accent); }
+    footer {
+        border-top: 1px solid var(--border);
+        text-align: center;
+        color: var(--text-dim);
+        font-size: 13px;
+        padding: 24px 20px;
+    }
+    @media (max-width: 560px) {
+        .card { flex-direction: column; align-items: stretch; text-align: center; }
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Учебный батальон</h1>
+    <div class="sub">Материалы, лекции и презентации — доступны для скачивания</div>
+    <div class="flagline"></div>
+</header>
+<main>
+    <h2>Основные лекции</h2>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Вводная лекция</div>
+            <div class="desc">Знакомство с батальоном, структура и базовые правила</div>
+        </div>
+        <a class="btn" href="presentations/вводная.pptx" download>Скачать</a>
+    </div>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Строевая подготовка</div>
+            <div class="desc">Строи, команды, повороты и движение в строю</div>
+        </div>
+        <a class="btn" href="presentations/строевая.pptx" download>Скачать</a>
+    </div>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Огневая подготовка</div>
+            <div class="desc">Основы обращения с оружием и техника безопасности</div>
+        </div>
+        <a class="btn" href="presentations/огневая.pptx" download>Скачать</a>
+    </div>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Транспортная подготовка</div>
+            <div class="desc">Перевозка личного состава, посадка и размещение</div>
+        </div>
+        <a class="btn" href="presentations/транспортная.pptx" download>Скачать</a>
+    </div>
+
+    <h2>Устав и дисциплина</h2>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Уставная подготовка</div>
+            <div class="desc">Устав, звания, субординация и поведение на постах</div>
+        </div>
+        <a class="btn" href="presentations/уставная.pptx" download>Скачать</a>
+    </div>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Дисциплинарная лекция</div>
+            <div class="desc">Виды нарушений, взыскания и порядок их применения</div>
+        </div>
+        <a class="btn" href="presentations/дисциплинарная.pptx" download>Скачать</a>
+    </div>
+
+    <div class="card">
+        <div class="info">
+            <div class="title">Поставки и смена</div>
+            <div class="desc">Поставочные мероприятия, смена караула, работа на ПМП</div>
+        </div>
+        <a class="btn" href="presentations/поставки-и-смена.pptx" download>Скачать</a>
+    </div>
+</main>
+<footer>
+    Учебный батальон &middot; Материалы для личного состава &middot; По вопросам обращайтесь к старшине
+</footer>
+</body>
+</html>
